@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 468"
+  short_description: "阴刻点阵：把照片的主体和空间收成暖白底上的单色几何大形，用反白线和点阵明暗刻出来"
+  default_prompt: "Use $xxd-panel-468 to turn my photo into Knockout Dot Block artwork."

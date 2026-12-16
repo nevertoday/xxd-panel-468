@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 468｜Knockout Dot Block: keeps the photo and rebuilds the subject and space as geometric masses and broken-leaf silhouettes on warm off-white, backed by one large geometric shape. One hue from the photo, in two depths, uses flat colour, reversed-out lines and dots, so the subject is solid blocks and knocked-out lines, not an outline. It sits slightly right of centre within even margins and a hairline, dense and ordered across most of the lower half. Tick marks and micro text frame the image; corner titles name an object or place; a lower-left number and one line restart each image. Title-block lettering, any language; Chinese if used is simplified beside small English, and no reflective remarks. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-468 or asks for a single-hue knockout block or dot shading from a photo.",
+  "short_description": "阴刻点阵：把照片的主体和空间收成暖白底上的单色几何大形，用反白线和点阵明暗刻出来",
+  "zh-CN": {
+    "name": "阴刻点阵",
+    "tagline": "把照片的主体收成暖白底上的单色大形，用反白线和点阵刻出。",
+    "look": "上半留着原照片，光线、质感和空间都还是摄影本身的样子。下半换成暖白底上的中世纪现代主义单色版画：硬边平涂，色相取照片里的主色，浓处深、浅处淡，主体全由实色块和阴刻反白的结构线构成，不勾轮廓，明暗靠点阵，几何大形和碎叶剪影背衬大块几何正形，看着沉静、清朗，略带怀旧。主体压在中轴偏右，左上与右上对角配重，边缘只留极细页边，图和字占下半的大半，密而有序，刻度线和微字围成框中框。上角小标题取照片里的具体物件或地点，左下是档案编号配短描述，编号每张另起，不写感想；文字不限语种，中文用简体并旁配英文小字，字像工程图签上的字，理性而诗意，是瑞士式的编辑排字。",
+    "traits": [
+      "暖白底上的单色硬边平涂",
+      "阴刻反白结构线",
+      "点阵明暗",
+      "几何大形与碎叶剪影",
+      "工程图签式微字"
+    ],
+    "good": [
+      "轮廓清楚、能收成大形的单个主体：一只狗、一杯茶、一把藤椅、一栋白房子",
+      "结构清楚的安静地方：有电线的坡道、海面上的帆船、低处望见的一丛花",
+      "人和周围拉开距离的照片：草地里的白裙、码头上的渔夫"
+    ],
+    "poor": [
+      "想勾上轮廓、改成多色，或换成深色底的需求",
+      "人群、满是招牌，或主体不清楚的杂乱画面",
+      "想在字里写感想、中文用繁体，或编号跨图连着排的需求"
+    ]
+  },
+  "en": {
+    "name": "Knockout Dot Block",
+    "tagline": "Turns the subject into one-hue geometric masses on warm off-white, cut with knockout lines and dots.",
+    "look": "The upper half keeps the photograph, with its light, texture and space left as they were. The lower half becomes a mid-century modernist block image on a warm off-white ground: hard-edged flat colour in the photograph's dominant hue, darker where the form is heavy and lighter where it opens, the subject made only of solid blocks and reversed-out structural lines, with no outline, tone carried by a dot pattern, geometric masses and broken-leaf silhouettes set against a large geometric shape, calm, clear and a little nostalgic. The subject sits slightly right of the centre axis, the upper corners balancing each other, with a hairline margin on every edge and image plus text filling most of the lower half, dense yet ordered, tick marks and micro text forming a frame within a frame. Small titles in the upper corners name an object or place in the photograph; an archive number and a short factual line sit at the lower left, the number starting fresh for each image, with no reflective remarks. Text may be in any language; Chinese, when used, is simplified and set beside small English, and the letters look like those on an engineering title block.",
+    "traits": [
+      "Single hue on warm off-white",
+      "Reversed-out structural lines",
+      "Dot-pattern shading",
+      "Geometric masses and broken leaves",
+      "Engineering title-block microtext"
+    ],
+    "good": [
+      "A single subject with a clear outline that can become large masses: a dog, a glass of tea, a cane chair, a white house",
+      "A quiet place with a clear structure: a sloping lane with power lines, a sailboat on the sea, flowers seen from below",
+      "A person set apart from the surroundings: a woman in a white dress in a meadow, a fisherman on a dock"
+    ],
+    "poor": [
+      "Requests for outlines, several hues, or a dark ground",
+      "Crowds, streets full of shop signs, or a cluttered scene with no clear subject",
+      "Requests for reflective captions, traditional Chinese characters, or numbering that continues from image to image"
+    ]
+  },
+  "ja": {
+    "name": "陰刻の点版",
+    "tagline": "写真の主体を、暖かい生成り地の単色の幾何にまとめ、白抜きの線と点で刻みます。",
+    "look": "上半分は元の写真のまま、光と質感と空間を残します。下半分は暖かい生成りの地にミッドセンチュリー・モダニズムの単色版画を置き、写真の主色を硬い縁で平らに塗り、濃い面と薄い面だけで調子を分け、主体はベタの色面と白抜きの構造線だけで作り、輪郭は描かず、明暗は点の模様で付け、幾何の大きな塊と途切れた葉のシルエットを大きな幾何の正形が背後で支え、落ち着いて晴れやかで、少し懐かしくなります。主体は中軸のやや右に置き、左上と右上を対角で釣り合わせ、周囲は髪の毛ほどの余白だけ残して、図と文字が下半分の大部分を密に、しかし整然と占め、目盛りと極小の文字が内側の枠を作ります。上の角の小さな題は写真にある具体的な物か場所から取り、左下には整理番号と事実だけの短い説明を置いて番号は図ごとに振り直し、感想は書かず、文字はどの言語でもよく、中国語なら簡体字にして脇に小さな英語を添え、図面の表題欄のような字で、理性と詩のあるスイスの編集デザインにします。",
+    "traits": [
+      "暖かい生成り地の単色平塗り",
+      "白抜きの構造線",
+      "点の模様による明暗",
+      "幾何の大形と途切れた葉",
+      "図面表題欄のような極小文字"
+    ],
+    "good": [
+      "大きな形にまとめられる、輪郭のはっきりした単体：犬、一杯の茶、籐の椅子、白い家",
+      "構造のわかる静かな場所：電線のある坂道、海の帆船、下から見上げた花",
+      "周囲と距離のある人：草地の白いドレス、桟橋の漁師"
+    ],
+    "poor": [
+      "輪郭線を引きたい、多色にしたい、暗い地にしたい場合",
+      "群衆、看板だらけの通り、主体のわからない雑然とした画面",
+      "感想を書きたい、中国語を繁体字にしたい、番号を図のあいだで続けたい場合"
+    ]
+  },
+  "ko": {
+    "name": "음각 점판",
+    "tagline": "사진 속 주체를 따뜻한 미색 바탕의 단색 기하 형태로 모으고, 파낸 흰 선과 점으로 새깁니다.",
+    "look": "위쪽은 원래 사진 그대로 빛과 질감과 공간을 남깁니다. 아래쪽은 따뜻한 미색 바탕 위의 미드센추리 모더니즘 단색 판화가 되며, 사진의 주조색을 단단한 가장자리로 평평하게 칠하고 진한 면과 옅은 면으로만 톤을 나누며, 주체는 속이 찬 색면과 하얗게 파낸 구조선으로만 이루어지고 윤곽선은 그리지 않으며, 명암은 점 무늬로 넣고, 기하학적 큰 덩어리와 끊긴 잎 실루엣을 큰 기하 형태가 뒤에서 받치며, 고요하고 맑고 조금 그립습니다. 주체는 중심축에서 조금 오른쪽에 두고 왼쪽 위와 오른쪽 위를 대각으로 맞추며, 가장자리는 머리카락처럼 가는 여백만 남기고, 그림과 글자가 아래쪽의 대부분을 빽빽하면서도 정돈되게 채우며, 눈금과 아주 작은 글자가 틀 안의 틀을 만듭니다. 위쪽 모서리의 작은 제목은 사진 속 구체적인 물건이나 장소에서 가져오고, 왼쪽 아래에는 기록 번호와 사실만 적은 짧은 설명을 두며 번호는 그림마다 새로 시작하고 감상은 쓰지 않으며, 글자는 어느 언어든 쓸 수 있고 중국어는 간체로 적어 옆에 작은 영어를 붙이며, 도면 제목란 같은 글자로 이성적이면서 시적인 스위스 편집 디자인을 이룹니다.",
+    "traits": [
+      "따뜻한 미색 바탕의 단색 평칠",
+      "하얗게 파낸 구조선",
+      "점 무늬의 명암",
+      "기하 덩어리와 끊긴 잎",
+      "도면 제목란 같은 미세 글자"
+    ],
+    "good": [
+      "큰 형태로 모을 수 있는, 윤곽이 분명한 하나의 주체: 개, 차 한 잔, 등나무 의자, 흰 집",
+      "구조가 분명한 조용한 곳: 전선이 있는 비탈길, 바다 위의 범선, 아래에서 본 꽃",
+      "주변과 거리가 있는 사람: 초원의 흰 드레스, 선착장의 어부"
+    ],
+    "poor": [
+      "윤곽선을 그리거나, 여러 색으로 바꾸거나, 어두운 바탕으로 하고 싶은 경우",
+      "여러 사람, 간판이 빼곡한 거리, 주체가 분명하지 않은 어수선한 화면",
+      "글에 감상을 쓰거나, 중국어를 번체로 쓰거나, 번호를 그림마다 이어서 매기고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "نقش النقاط",
+    "tagline": "يحوّل عنصر الصورة إلى كتل هندسية بلون واحد على أرضية دافئة فاتحة، بخطوط محفورة بيضاء ونقاط.",
+    "look": "يبقى النصف العلوي صورة فوتوغرافية، بضوئها وملمسها وفضائها. يصير النصف السفلي طبعة أحادية اللون على أرضية دافئة مائلة إلى الأبيض، بأسلوب حداثة منتصف القرن: لون مسطح بحواف قاطعة من اللون الغالب في الصورة، أغمق حيث يثقل الشكل وأفتح حيث ينفتح، والعنصر مكوّن من مساحات مصمتة وخطوط إنشائية بيضاء محفورة فقط، بلا محيط مرسوم، والنور والظل بنقاط، وكتل هندسية وظلال أوراق متكسرة تسندها هيئة هندسية كبيرة، في هدوء وصفاء وفيه شيء من الحنين. يميل العنصر إلى يمين المحور، ويتوازن الركنان العلويان على قطر، مع هامش رفيع كشعرة على الأطراف، فيملأ الرسم والكتابة معظم النصف السفلي بكثافة مرتّبة، وتصنع علامات القياس والكتابة الدقيقة إطاراً داخل الإطار. تُستمد العناوين الصغيرة في الزوايا العليا من شيء أو مكان محدد في الصورة، وفي الأسفل يساراً علامة أرشيف مع وصف واقعي قصير، ويبدأ الترقيم من جديد في كل صورة بلا خواطر؛ والنص بأي لغة، والصينية إن وُجدت فمبسّطة وإلى جانبها إنجليزية صغيرة، بحروف تشبه خانة العنوان في رسم هندسي، ضمن تصميم تحريري سويسري يجمع العقل والشعر.",
+    "traits": [
+      "لون واحد على أرضية دافئة فاتحة",
+      "خطوط إنشائية محفورة بيضاء",
+      "تظليل بنقش النقاط",
+      "كتل هندسية وأوراق متكسرة",
+      "كتابة دقيقة كخانة عنوان هندسية"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط يمكن جمعه في كتل كبيرة: كلب، كأس شاي، كرسي خيزران، بيت أبيض",
+      "مكان هادئ بنيته واضحة: منحدر بأسلاك كهرباء، مركب شراعي على البحر، زهور تُرى من الأسفل",
+      "شخص بعيد عن ما حوله: امرأة بثوب أبيض في مرج، صياد على رصيف"
+    ],
+    "poor": [
+      "طلب خطوط محيط، أو عدة ألوان، أو أرضية داكنة",
+      "حشود، أو شوارع ممتلئة بلافتات المحال، أو مشهد مزدحم بلا عنصر واضح",
+      "طلب عبارات وجدانية، أو صينية بالحروف التقليدية، أو ترقيم يتصل من صورة إلى أخرى"
+    ]
+  }
+}
